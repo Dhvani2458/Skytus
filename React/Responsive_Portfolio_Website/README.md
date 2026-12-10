@@ -4,7 +4,7 @@ A responsive personal portfolio website built using React.js and CSS to showcase
 
 ## 🌐 Live Demo
 
-**Visit my portfolio:** https://responsiveportfoliowebsite.vercel.app/
+**Visit my portfolio:** https://portfoliowebsite-one-ecru.vercel.app/
 
 ## ✨ Features
 

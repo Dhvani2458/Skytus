@@ -8,7 +8,7 @@ The application allows users to search products, filter them by category, view p
 
 ## Live Demo
 
-**Live Website:** https://api-basedproductlisting.vercel.app/
+**Live Website:** https://api-based-product-lemon.vercel.app/
 
 ## Features
 

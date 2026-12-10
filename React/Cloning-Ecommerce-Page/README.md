@@ -2,7 +2,7 @@
 
 ## 🌐 Live Demo
 
-**Visit the website:** https://cloning-ecommerce-page.vercel.app/
+**Visit the website:** https://cloning-ecommerce.vercel.app/
 
 ## 📌 Project Overview
 

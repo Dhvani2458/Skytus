@@ -4,7 +4,7 @@ A responsive weather application that allows users to search for any city and vi
 
 ## 🌐 Live Demo
 
-[**View Weatherly Live**](https://weatherapp-blush-nine.vercel.app/)
+[**View Weatherly Live**](https://weatherapp-pink-nu.vercel.app/)
 
 ## ✨ Features
 

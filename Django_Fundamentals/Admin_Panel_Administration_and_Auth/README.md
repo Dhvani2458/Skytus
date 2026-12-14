@@ -69,7 +69,7 @@ python manage.py runserver
 ## How to Test
 
 1. Start the Django development server.
-2. Live Link `https://admin-panel-administration-and-auth.onrender.com`
+2. Live Link https://admin-panel-administration-and-auth.onrender.com
 3. Open `http://127.0.0.1:8000/admin/`.
 4. Log in using the superuser credentials.
 5. Open the Books section to add, edit, search, filter, or delete book records.

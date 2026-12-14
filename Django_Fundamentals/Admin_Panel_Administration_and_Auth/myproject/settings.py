@@ -37,7 +37,7 @@ ALLOWED_HOSTS = [
 
 ALLOWED_HOSTS += [
     host.strip()
-    for host in os.environ.get('ALLOWED_HOSTS', '').split(',')
+    for host in os.environ.get('ALLOWED_HOSTS', 'project-setup-architecture-and-routing.onrender.com').split(',')
     if host.strip()
 ]
 
@@ -149,16 +149,4 @@ STORAGES = {
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
 
-MAILERS = {
-    EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
-}
-
-INSTALLED_APPS = [
-    'django.contrib.admin',
-    'django.contrib.auth',
-    'django.contrib.contenttypes',
-    'django.contrib.sessions',
-    'django.contrib.messages',
-    'django.contrib.staticfiles',
-    'myapp',
-]
+EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'

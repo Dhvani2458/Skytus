@@ -37,7 +37,7 @@ ALLOWED_HOSTS = [
 
 ALLOWED_HOSTS += [
     host.strip()
-    for host in os.environ.get('ALLOWED_HOSTS', 'project-setup-architecture-and-routing.onrender.com').split(',')
+    for host in os.environ.get('ALLOWED_HOSTS', 'Admin_Panel_Administration_and_Auth.onrender.com').split(',')
     if host.strip()
 ]
 

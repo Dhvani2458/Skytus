@@ -20,7 +20,7 @@ A modern and responsive Todo application built using React and Vite. TaskFlow he
 - **Responsive Design:** Works on desktop, tablet, and mobile devices.
 - **Clear Completed:** Remove all completed tasks at once.
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies Used :
 
 - React.js
 - JavaScript (ES6+)

@@ -114,7 +114,7 @@ TaskFlow uses the browser's Local Storage API to save tasks and theme preference
 
 The application is deployed using **Vercel**.
 
-Live URL: https://todoapp-ten-sandy.vercel.app/
+Live URL: https://todoapp-eosin-five-98.vercel.app/
 
 ## 👩‍💻 Author
 

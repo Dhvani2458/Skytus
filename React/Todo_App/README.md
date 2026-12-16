@@ -4,7 +4,7 @@ A modern and responsive Todo application built using React and Vite. TaskFlow he
 
 ## 🚀 Live Demo
 
-[**View TaskFlow – Todo App**](https://todoapp-eosin-five-98.vercel.app//)
+[**View TaskFlow – Todo App**](https://todoapp-eosin-five-98.vercel.app/)
 
 ## ✨ Features
 

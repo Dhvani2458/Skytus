@@ -71,7 +71,7 @@ python manage.py runserver
 1. Start the Django development server.
 2. Live Link https://admin-panel-administration-and-auth.onrender.com
 3. Open `http://127.0.0.1:8000/admin/`.
-4. Log in using the superuser credentials.
+4. Log in using the superuser credentials. admin, admin@2458
 5. Open the Books section to add, edit, search, filter, or delete book records.
 6. Open `http://127.0.0.1:8000/items/` in a logged-out browser session to verify the login protection.
 7. Log in and verify that the protected page becomes accessible.

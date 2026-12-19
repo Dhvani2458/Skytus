@@ -55,7 +55,7 @@ A modern and interactive User Management Application built using **React.js** an
 2. Navigate to the project directory:
 
    ```bash
-   cd Skytus/React/User_Management_App
+   cd Skytus/React/User_List_App
    ```
 
 3. Install dependencies:

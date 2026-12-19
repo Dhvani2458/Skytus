@@ -1,16 +1,97 @@
-# React + Vite
+# 👥 User Management App – React Practical Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and interactive User Management Application built using **React.js** and **Vite**. This application allows users to view, add, search, filter, activate, deactivate, and delete user accounts through a clean and responsive dashboard.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**[View User Management App](https://user-list-app-mu.vercel.app/)**
 
-## React Compiler
+## 📂 GitHub Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[User Management App – GitHub](https://github.com/Dhvani2458/Skytus/tree/main/React/User_List_App)
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Display Users:** View all registered users in attractive user cards.
+- **Add Users:** Add new users with name, email, and role.
+- **Activate Users:** Change inactive users to active.
+- **Deactivate Users:** Change active users to inactive.
+- **Delete Users:** Remove users from the list.
+- **Search Users:** Search users by name or email.
+- **Filter Users:** Filter users by All, Active, and Inactive status.
+- **User Statistics:** Display total, active, and inactive user counts.
+- **Active User Highlighting:** Highlight active users with a green border.
+- **Conditional Rendering:** Display "No users available" when no matching users are found.
+- **Responsive Design:** User-friendly interface for desktop and mobile devices.
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- JSX
+- CSS3
+- Vite
+
+## 📚 React Concepts Implemented
+
+| Concept | Description |
+|---|---|
+| Functional Components | Created reusable React components. |
+| Components & Props | Passed user information and functions from parent to child components. |
+| useState Hook | Managed user data, search, filters, and form inputs. |
+| Event Handling | Used onClick, onChange, and onSubmit events. |
+| Conditional Rendering | Displayed users and empty-state messages conditionally. |
+| Array Methods | Used map() and filter() to manage and display users. |
+| Dynamic Styling | Highlighted active and inactive users using CSS classes. |
+
+## ⚙️ Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Dhvani2458/Skytus.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Skytus/React/User_Management_App
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 🚀 Build for Production
+
+Run the following command to create a production build:
+
+```bash
+npm run build
+```
+
+## 📸 Application Overview
+
+The application provides a dashboard with user statistics, a user registration form, search functionality, status filters, and individual user cards with activation and deletion controls.
+
+## 👩‍💻 Author
+
+**Dhvani Tandel**
+
+B.Tech IT – Specialization in Cyber Security
+
+Developed as part of the React Internship Practical Project at **Skytus**.
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!

@@ -1,0 +1,112 @@
+
+.user-card {
+  background: #ffffff;
+  border: 1px solid #e8e5f0;
+  border-radius: 16px;
+  padding: 22px;
+  transition: 0.25s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(48, 35, 90, 0.09);
+}
+
+.active-card {
+  border-left: 4px solid #16a36a;
+}
+
+.user-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #eee8ff;
+  color: #7045c6;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 11px;
+  border-radius: 20px;
+}
+
+.status.active {
+  color: #087c4c;
+  background: #dcfce9;
+}
+
+.status.inactive {
+  color: #b45309;
+  background: #fff1d6;
+}
+
+.user-details h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: #252139;
+}
+
+.user-details p {
+  color: #88849a;
+  font-size: 13px;
+  margin-bottom: 13px;
+  overflow-wrap: anywhere;
+}
+
+.user-role {
+  display: inline-block;
+  background: #f1edfa;
+  color: #7045c6;
+  padding: 6px 11px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.user-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 22px;
+}
+
+.user-actions button {
+  flex: 1;
+  padding: 10px 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.activate-btn {
+  background: #dcfce9;
+  color: #087c4c;
+}
+
+.deactivate-btn {
+  background: #fff1d6;
+  color: #a15c00;
+}
+
+.delete-btn {
+  background: #feecec;
+  color: #d14343;
+}
+
+.user-actions button:hover {
+  filter: brightness(0.95);
+}

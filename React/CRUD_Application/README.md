@@ -29,24 +29,12 @@ SpendWise is a full-stack expense tracking web application designed to help user
 | CSS3 | Styling and responsive design |
 | Node.js | Backend runtime |
 | Express.js | REST API development |
-| MongoDB Atlas | Database |
-| Mongoose | Database modeling |
-| JWT | Authentication |
-| bcryptjs | Password hashing |
 | Vercel | Frontend deployment |
 
 ## 📂 Project Structure
 
 ```text
 Expense_Tracker/
-│
-├── backend/
-│   ├── config/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── server.js
-│   └── .env
 │
 ├── src/
 │   ├── api/

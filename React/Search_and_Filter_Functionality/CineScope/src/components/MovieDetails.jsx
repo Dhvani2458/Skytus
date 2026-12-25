@@ -30,6 +30,7 @@ export default function MovieDetails({
 }) {
   const [details, setDetails] = useState(null);
   const [cast, setCast] = useState([]);
+  const [trailer, setTrailer] = useState("");
   const [showTrailer, setShowTrailer] = useState(false);
   const [providers, setProviders] = useState([]);
   const [loading, setLoading] = useState(false);

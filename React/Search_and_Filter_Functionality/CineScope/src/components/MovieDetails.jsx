@@ -30,7 +30,7 @@ export default function MovieDetails({
 }) {
   const [details, setDetails] = useState(null);
   const [cast, setCast] = useState([]);
-  const [trailer, setTrailer] = useState("");
+  const [showtrailer, setTrailer] = useState(false);
   const [providers, setProviders] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -77,9 +77,8 @@ export default function MovieDetails({
 
         setTrailer(
           officialTrailer || anyTrailer
-            ? `https://www.youtube.com/watch?v=${
-                (officialTrailer || anyTrailer).key
-              }`
+            ? `https://www.youtube.com/watch?v=${(officialTrailer || anyTrailer).key
+            }`
             : ""
         );
 
@@ -88,13 +87,13 @@ export default function MovieDetails({
         setProviders(
           indiaProviders
             ? [
-                ...(indiaProviders.flatrate || []),
-                ...(indiaProviders.free || []),
-                ...(indiaProviders.ads || []),
-              ].filter(
-                (provider, index, array) =>
-                  array.findIndex((item) => item.provider_id === provider.provider_id) === index
-              )
+              ...(indiaProviders.flatrate || []),
+              ...(indiaProviders.free || []),
+              ...(indiaProviders.ads || []),
+            ].filter(
+              (provider, index, array) =>
+                array.findIndex((item) => item.provider_id === provider.provider_id) === index
+            )
             : []
         );
       } catch (err) {
@@ -196,21 +195,15 @@ export default function MovieDetails({
 
             {error && <p className="error-message">{error}</p>}
 
+
             <div className="details-actions">
-              {trailer ? (
-                <a
+              {trailer && (
+                <button
                   className="primary-btn"
-                  href={trailer}
-                  target="_blank"
-                  rel="noreferrer"
+                  onClick={() => setShowTrailer(true)}
                 >
                   <Play size={17} fill="currentColor" />
                   Watch Trailer
-                </a>
-              ) : (
-                <button className="primary-btn" disabled>
-                  <Play size={17} />
-                  Trailer Unavailable
                 </button>
               )}
 
@@ -225,7 +218,28 @@ export default function MovieDetails({
                 )}
                 {isSaved ? "Saved" : "Add to Watchlist"}
               </button>
+
+              {showTrailer && trailer && (
+                <div className="trailer-overlay">
+                  <div className="trailer-container">
+                    <button
+                      className="modal-close"
+                      onClick={() => setShowTrailer(false)}
+                    >
+                      <X size={22} />
+                    </button>
+
+                    <iframe
+                      src={`${trailer.replace("watch?v=", "embed/")}?autoplay=1`}
+                      title={`${movie.title} trailer`}
+                      allow="autoplay; encrypted-media; picture-in-picture"
+                      allowFullScreen
+                    />
+                  </div>
+                </div>
+              )}
             </div>
+
 
             {cast.length > 0 && (
               <div className="extra-details">

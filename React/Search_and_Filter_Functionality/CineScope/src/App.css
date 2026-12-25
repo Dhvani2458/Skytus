@@ -973,3 +973,21 @@
   right: 0;
   z-index: 2;
 }
+
+/* Responsive featured movie background */
+.hero {
+  background-size: 100% 100%, 100% auto !important;
+  background-position: center, top center !important;
+  background-repeat: no-repeat !important;
+  background-color: #101014;
+  min-height: clamp(570px, 56.25vw, 760px);
+}
+
+/* Tablet and mobile */
+@media (max-width: 700px) {
+  .hero {
+    min-height: 510px;
+    background-size: 100% 100%, 100% auto !important;
+    background-position: center, top center !important;
+  }
+}

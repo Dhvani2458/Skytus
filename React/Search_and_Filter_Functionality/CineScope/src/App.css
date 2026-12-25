@@ -608,9 +608,12 @@
 }
 
 .details-backdrop {
-  height: 260px;
-  background-position: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
   background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
 }
 
 .details-body {
@@ -859,7 +862,8 @@
   }
 
   .details-backdrop {
-    height: 210px;
+    height: auto;
+    aspect-ratio: 16 / 9;
   }
 
   .footer {

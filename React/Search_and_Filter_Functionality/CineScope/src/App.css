@@ -614,7 +614,8 @@
 }
 
 .details-body {
-  display: flex;
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
   gap: 27px;
   padding: 0 30px 32px;
   margin-top: -80px;
@@ -622,13 +623,13 @@
 }
 
 .details-poster {
-  display: block;
+  width: 170px;
   justify-self: center;
-  margin-inline: auto;
-  object-position: center;
+  flex-shrink: 0;
 }
 
 .details-poster img {
+  display: block;
   width: 100%;
   border-radius: 10px;
   border: 3px solid #24212d;
@@ -835,14 +836,19 @@
   }
 
   .details-body {
-    display: block;
-    padding: 0 20px 25px;
-    margin-top: -65px;
-  }
+  display: block;
+  padding: 0 20px 25px;
+  margin-top: -65px;
+}
 
-  .details-poster {
-    width: 125px;
-  }
+.details-poster {
+  width: 125px;
+  margin: 0 auto;
+}
+
+.details-info {
+  padding-top: 20px;
+}
 
   .details-info {
     padding-top: 20px;

@@ -622,8 +622,10 @@
 }
 
 .details-poster {
-  width: 170px;
-  flex-shrink: 0;
+  display: block;
+  justify-self: center;
+  margin-inline: auto;
+  object-position: center;
 }
 
 .details-poster img {
